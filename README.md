@@ -59,12 +59,12 @@ Currently studying Computer Science, I focus on building scalable applications w
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 1, 2026: merged pull request [#1](https://github.com/nabilkencana/Dalang-Style) in [nabilkencana/Dalang-Style](https://github.com/nabilkencana/Dalang-Style).
+- Dec 1, 2026: opened pull request [#1](https://github.com/nabilkencana/Dalang-Style) in [nabilkencana/Dalang-Style](https://github.com/nabilkencana/Dalang-Style).
 - Nov 29, 2026: pushed 1 commit to [nabilkencana/Dalang-Style](https://github.com/nabilkencana/Dalang-Style).
 - Nov 30, 2026: pushed 1 commit to [nabilkencana/Dalang-Style](https://github.com/nabilkencana/Dalang-Style).
 - Nov 27, 2026: pushed 1 commit to [nabilkencana/Console-Hub](https://github.com/nabilkencana/Console-Hub).
 - Nov 26, 2026: pushed 1 commit to [nabilkencana/Dalang-Style](https://github.com/nabilkencana/Dalang-Style).
-- Nov 26, 2026: pushed 1 commit to [nabilkencana/Console-Hub](https://github.com/nabilkencana/Console-Hub).
-- Nov 25, 2026: pushed 1 commit to [nabilkencana/Console-Hub](https://github.com/nabilkencana/Console-Hub).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
