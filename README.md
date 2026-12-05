@@ -32,7 +32,7 @@ Currently studying Computer Science, I focus on building scalable applications w
 | Project | Focus | Why it matters |
 | --- | --- | --- |
 | [**MOVITE Frontend**](https://github.com/nabilkencana/dev-frontend-undangan) | Invitation website | Website for create digital invitation easily and quickly. Built with React Js. |
-| [**Oksigen Medis 24 Jam (Mobile)**](https://github.com/nabilkencana/oksigen24medis-mobile) | Medical oxygen supply platform | Mobile application for ordering and delivering medical oxygen, including emergency features and order tracking. Built with Flutter.<br><sub>🕒 Updated Aug 27, 2026</sub> |
+| [**Oksigen Medis 24 Jam (Mobile)**](https://github.com/nabilkencana/oksigen24medis-mobile) | Medical oxygen supply platform | Mobile application for ordering and delivering medical oxygen, including emergency features and order tracking. Built with Flutter.<br><sub>🕒 Updated Dec 5, 2026</sub> |
 | [**Portofolio NabilKencana**](https://github.com/nabilkencana/Portofolio) | Portfolio website NabilKencana | Portfolio website NabilKencana to show my project and my skill. Built with Vite Js.<br><sub>🕒 Updated Aug 29, 2026</sub> |
 <!-- AUTO:FEATURED:END -->
 
