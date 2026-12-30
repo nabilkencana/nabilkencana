@@ -59,8 +59,8 @@ Currently studying Computer Science, I focus on building scalable applications w
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 29, 2026: created a branch in [nabilkencana/Bali-Mask](https://github.com/nabilkencana/Bali-Mask).
 - Dec 29, 2026: pushed 1 commit to [nabilkencana/Bali-Mask](https://github.com/nabilkencana/Bali-Mask).
+- Dec 29, 2026: created a branch in [nabilkencana/Bali-Mask](https://github.com/nabilkencana/Bali-Mask).
 - Dec 19, 2026: created a branch in [nabilkencana/My-Workspace](https://github.com/nabilkencana/My-Workspace).
 - Dec 15, 2026: pushed 1 commit to [nabilkencana/SuaraMoklet-Frontend](https://github.com/nabilkencana/SuaraMoklet-Frontend).
 - Dec 3, 2026: pushed 1 commit to [nabilkencana/Dalang-Style](https://github.com/nabilkencana/Dalang-Style).
